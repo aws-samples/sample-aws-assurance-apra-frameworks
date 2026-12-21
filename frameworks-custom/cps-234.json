@@ -1,0 +1,649 @@
+{
+  "framework": {
+    "name": "apra-cps-234",
+    "version": "1.0",
+    "title": "APRA CPS 234 Information Security - AWS Assurance custom framework",
+    "description": "Custom framework mapping APRA CPS 234 Information Security to AWS Assurance controls. Educational sample only, not legal advice; using it does not make you compliant with CPS 234 and APRA has not reviewed or endorsed it. APRA prudential standards are © Australian Prudential Regulation Authority, used under CC BY 4.0. See the repository README for the full disclaimer."
+  },
+  "controlGroups": [
+    {
+      "id": "RR",
+      "title": "Roles and responsibilities",
+      "displayOrder": 1,
+      "controls": [
+        {
+          "id": "RR-01",
+          "title": "Board accountability for information security",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 234 para 13. Guidance: CPG 234 - Considerations for the Board. The Board is ultimately responsible for information security.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RR-01-R1", "description": "The Board is ultimately responsible for the information security of the entity."},
+            {"id": "RR-01-R2", "description": "The Board ensures the entity maintains information security in a manner commensurate with the size and extent of threats to its information assets, enabling its continued sound operation."}
+          ]
+        },
+        {
+          "id": "RR-02",
+          "title": "Board oversight, escalation and reporting",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 234 para 13. Guidance: CPG 234 - Roles and responsibilities; Attachment H (Reporting). Board oversight supported by reporting and escalation.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RR-02-R1", "description": "The Board exercises oversight of information security, seeking assurance and challenging management as appropriate."},
+            {"id": "RR-02-R2", "description": "Oversight is supported by sufficient and timely reporting and by defined escalation of information security risks and issues."}
+          ]
+        },
+        {
+          "id": "RR-03",
+          "title": "Defined information security roles and responsibilities",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 234 para 14. Guidance: CPG 234 - Roles and responsibilities. Roles and responsibilities are clearly defined.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RR-03-R1", "description": "Information security roles and responsibilities are clearly defined for the Board, senior management, and governing bodies."},
+            {"id": "RR-03-R2", "description": "Information security roles and responsibilities are clearly defined for individuals with responsibility for decision-making, approval, oversight, operations and other information security functions."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CAP",
+      "title": "Information security capability",
+      "displayOrder": 2,
+      "controls": [
+        {
+          "id": "CAP-01",
+          "title": "Information security capability",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 234 para 15. Guidance: CPG 234 - Information security capability. Capability commensurate with threats.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "CAP-01-R1", "description": "An information security capability of resources, skills and controls is maintained commensurate with the size and extent of threats to the entity's information assets, enabling its continued sound operation."}
+          ]
+        },
+        {
+          "id": "CAP-02",
+          "title": "Third-party and related-party capability assessment",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 234 para 16. Guidance: CPG 234 - Information security capability. Assessment of related and third-party capability.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "CAP-02-R1", "description": "Where information assets are managed by a related party or third party, the entity assesses that party's information security capability, commensurate with the potential consequences of an information security incident affecting those assets."}
+          ]
+        },
+        {
+          "id": "CAP-03",
+          "title": "Active maintenance of capability",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 234 para 17. Guidance: CPG 234 - Information security capability. Capability is actively maintained as threats change.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "CAP-03-R1", "description": "The entity actively maintains its information security capability with respect to changes in vulnerabilities and threats, including those resulting from changes to its information assets or business environment."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "POL",
+      "title": "Policy framework",
+      "displayOrder": 3,
+      "controls": [
+        {
+          "id": "POL-01",
+          "title": "Information security policy framework",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 234 para 18. Guidance: CPG 234 - Policy framework. A policy framework commensurate with exposures.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "POL-01-R1", "description": "An information security policy framework is maintained, commensurate with the entity's exposures to vulnerabilities and threats."}
+          ]
+        },
+        {
+          "id": "POL-02",
+          "title": "Policy direction to all obligated parties",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 234 para 19. Guidance: CPG 234 - Policy framework. The framework directs all obligated parties.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "POL-02-R1", "description": "The information security policy framework provides direction on the responsibilities of all parties who have an obligation to maintain information security, including staff, contractors, consultants, related parties, third parties and customers."}
+          ]
+        },
+        {
+          "id": "POL-03",
+          "title": "Policy enforcement guardrails",
+          "workflowType": "hybrid",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 234 para 18. Guidance: CPG 234 - Policy framework. Technical enforcement of the policy framework through governance guardrails.",
+          "controlIntents": ["organizationGovernancePolicyConfiguration", "accountOrganizationConfiguration"],
+          "requirements": [
+            {"id": "POL-03-R1", "description": "Organization-level governance policies enforce security guardrails across accounts."},
+            {"id": "POL-03-R2", "description": "Policy exceptions are governed, documented, and approved."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ACL",
+      "title": "Asset identification and classification",
+      "displayOrder": 4,
+      "controls": [
+        {
+          "id": "ACL-01",
+          "title": "Information asset identification",
+          "workflowType": "hybrid",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 234 para 20. Guidance: CPG 234 - Information asset identification and classification. Identification of information assets. Scan covers R1-R3; upload evidence for R4.",
+          "controlIntents": ["resourceInventoryConfiguration", "managedInstanceInventoryConfiguration", "softwareInventoryConfiguration"],
+          "requirements": [
+            {"id": "ACL-01-R1", "description": "A resource inventory of information assets is maintained."},
+            {"id": "ACL-01-R2", "description": "Managed instance inventory is collected for compute assets."},
+            {"id": "ACL-01-R3", "description": "A software inventory of installed packages and components is maintained."},
+            {"id": "ACL-01-R4", "description": "Identification includes infrastructure, ancillary systems, and information assets managed by related parties and third parties."}
+          ]
+        },
+        {
+          "id": "ACL-02",
+          "title": "Classification by criticality and sensitivity",
+          "workflowType": "hybrid",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 234 para 20. Guidance: CPG 234 - Information asset identification and classification. Classification by criticality and sensitivity. Scan covers R1; upload evidence for R2-R3.",
+          "controlIntents": ["dataClassificationConfiguration"],
+          "requirements": [
+            {"id": "ACL-02-R1", "description": "Sensitive data is identified and classified."},
+            {"id": "ACL-02-R2", "description": "Information assets, including those managed by related and third parties, are classified by criticality and sensitivity, reflecting the degree to which an incident affecting an asset could materially affect the entity or its customers."},
+            {"id": "ACL-02-R3", "description": "A classification methodology is maintained and kept current, re-rating existing assets and classifying new ones at least annually or on a material change to information assets or the business environment."}
+          ]
+        },
+        {
+          "id": "ACL-03",
+          "title": "AI model and agent inventory",
+          "workflowType": "hybrid",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 234 para 20. Guidance: CPG 234 - Information asset identification and classification. Inventory of AI/ML models and agents as information assets. Scan covers R1; upload evidence for R2.",
+          "controlIntents": ["modelInventoryConfiguration"],
+          "requirements": [
+            {"id": "ACL-03-R1", "description": "Registered AI/ML models and agents, including their versions, endpoints, deployments, and owners, are inventoried."},
+            {"id": "ACL-03-R2", "description": "The inventory includes models and agents managed by related parties and third parties."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IC",
+      "title": "Implementation of controls",
+      "displayOrder": 5,
+      "controls": [
+        {
+          "id": "IC-01",
+          "title": "Identity and access management",
+          "workflowType": "automated-scan",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls, Attachment C (Identity and access). Identity and access controls for information assets.",
+          "controlIntents": ["mfaConfiguration", "leastPrivilegeConfiguration", "identityAuthorizationConfiguration", "privilegedAccessConfiguration", "secretCredentialConfiguration", "identityAuthenticationConfiguration", "sessionTimeoutConfiguration"],
+          "requirements": [
+            {"id": "IC-01-R1", "description": "MFA is enforced for all human and privileged access."},
+            {"id": "IC-01-R2", "description": "Access follows least privilege; no excessive permissions."},
+            {"id": "IC-01-R3", "description": "Privileged access is restricted and controlled."},
+            {"id": "IC-01-R4", "description": "Secrets and credentials are managed; no long-lived static secrets."},
+            {"id": "IC-01-R5", "description": "Authentication mechanisms meet strength requirements."},
+            {"id": "IC-01-R6", "description": "Idle sessions time out."}
+          ]
+        },
+        {
+          "id": "IC-02",
+          "title": "Encryption at rest",
+          "workflowType": "automated-scan",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls, Attachment E (Cryptographic techniques). Encryption of information assets at rest.",
+          "controlIntents": ["storageEncryptionConfiguration"],
+          "requirements": [
+            {"id": "IC-02-R1", "description": "Storage resources have encryption at rest enabled."},
+            {"id": "IC-02-R2", "description": "Backups and snapshots are encrypted."}
+          ]
+        },
+        {
+          "id": "IC-03",
+          "title": "Encryption in transit",
+          "workflowType": "automated-scan",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls, Attachment E (Cryptographic techniques). Encryption of information assets in transit.",
+          "controlIntents": ["transitEncryptionConfiguration", "certificateConfiguration"],
+          "requirements": [
+            {"id": "IC-03-R1", "description": "Data in transit uses current TLS protocols."},
+            {"id": "IC-03-R2", "description": "Certificates are valid, trusted, and unexpired."}
+          ]
+        },
+        {
+          "id": "IC-04",
+          "title": "Key management and rotation",
+          "workflowType": "automated-scan",
+          "displayOrder": 4,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls, Attachment E (Cryptographic techniques). Cryptographic key management.",
+          "controlIntents": ["keyManagementConfiguration", "keyRotationConfiguration", "cryptographicAlgorithmConfiguration"],
+          "requirements": [
+            {"id": "IC-04-R1", "description": "Keys are managed in a KMS with controlled access."},
+            {"id": "IC-04-R2", "description": "Key rotation is enabled."},
+            {"id": "IC-04-R3", "description": "Approved algorithms and key lengths are used."}
+          ]
+        },
+        {
+          "id": "IC-05",
+          "title": "Network security and segmentation",
+          "workflowType": "automated-scan",
+          "displayOrder": 5,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls, Attachment A (Security principles). Network controls and segmentation.",
+          "controlIntents": ["publicAccessConfiguration", "networkIngressConfiguration", "networkEgressConfiguration", "networkSegmentationConfiguration"],
+          "requirements": [
+            {"id": "IC-05-R1", "description": "No unintended public exposure."},
+            {"id": "IC-05-R2", "description": "Inbound access restricted to required sources and ports."},
+            {"id": "IC-05-R3", "description": "Outbound access is controlled."},
+            {"id": "IC-05-R4", "description": "Network is segmented between environments and tiers."}
+          ]
+        },
+        {
+          "id": "IC-06",
+          "title": "Internet-facing workload protection",
+          "workflowType": "automated-scan",
+          "displayOrder": 6,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls. Conditional: mark not-applicable with a reason if there are no internet-facing workloads.",
+          "controlIntents": ["ddosProtectionConfiguration", "webRequestMatchConfiguration", "dnsEmailSecurityConfiguration"],
+          "requirements": [
+            {"id": "IC-06-R1", "description": "Internet-facing endpoints have DDoS protection."},
+            {"id": "IC-06-R2", "description": "Public web endpoints have web request filtering."},
+            {"id": "IC-06-R3", "description": "DNS and email security controls are configured."}
+          ]
+        },
+        {
+          "id": "IC-07",
+          "title": "Secure configuration and hardening",
+          "workflowType": "automated-scan",
+          "displayOrder": 7,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls, Attachment D (Software security). Secure baseline configuration and hardening.",
+          "controlIntents": ["systemHardeningConfiguration"],
+          "requirements": [
+            {"id": "IC-07-R1", "description": "Resources meet a secure baseline; unsafe defaults disabled."},
+            {"id": "IC-07-R2", "description": "Least-functionality enforced; unnecessary services and protocols disabled."}
+          ]
+        },
+        {
+          "id": "IC-08",
+          "title": "Vulnerability and patch management",
+          "workflowType": "hybrid",
+          "displayOrder": 8,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls, Attachment D (Software security). Scan covers R1-R6; upload evidence for R7.",
+          "controlIntents": ["vulnerabilityScanningConfiguration", "vulnerabilityFindings", "softwareInventoryConfiguration", "patchManagementConfiguration", "complianceResultFindings", "remediationActionConfiguration"],
+          "requirements": [
+            {"id": "IC-08-R1", "description": "Vulnerability scanning enabled for compute and container images."},
+            {"id": "IC-08-R2", "description": "Identified vulnerabilities are tracked to remediation, prioritised by runtime exposure where available."},
+            {"id": "IC-08-R3", "description": "A software inventory of installed packages and components is maintained to scope vulnerability and patch management."},
+            {"id": "IC-08-R4", "description": "Patch baselines and automation configured for managed instances."},
+            {"id": "IC-08-R5", "description": "Patch compliance is measured, and managed instances are confirmed compliant against patch baselines."},
+            {"id": "IC-08-R6", "description": "Automated remediation is configured for identified vulnerabilities and non-compliant resources."},
+            {"id": "IC-08-R7", "description": "A remediation standard sets patching timeframes by severity and governs end-of-life/out-of-support software, management-approved."}
+          ]
+        },
+        {
+          "id": "IC-09",
+          "title": "Software security and change control",
+          "workflowType": "hybrid",
+          "displayOrder": 9,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls, Attachment D (Software security). Scan covers R1-R4; upload evidence for R5.",
+          "controlIntents": ["softwareIntegrityConfiguration", "sourceControlProtectionConfiguration", "codeChangeApprovalActivity", "dualAuthorizationConfiguration"],
+          "requirements": [
+            {"id": "IC-09-R1", "description": "Artifact integrity enforced: signing, trusted sources, template validation."},
+            {"id": "IC-09-R2", "description": "Source and build pipelines protected from unauthorized change."},
+            {"id": "IC-09-R3", "description": "Changes pass an approval gate before release."},
+            {"id": "IC-09-R4", "description": "Two-person control (dual authorization) is enforced for high-impact or destructive changes."},
+            {"id": "IC-09-R5", "description": "Secure SDLC and change procedures cover end-user developed/configured software (spreadsheets, low-code), management-approved."}
+          ]
+        },
+        {
+          "id": "IC-10",
+          "title": "Malware protection",
+          "workflowType": "automated-scan",
+          "displayOrder": 10,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls. Malware protection and detection.",
+          "controlIntents": ["malwareProtectionConfiguration", "malwareFindings"],
+          "requirements": [
+            {"id": "IC-10-R1", "description": "Malware protection enabled for applicable workloads and storage."},
+            {"id": "IC-10-R2", "description": "Malware detections are surfaced and tracked to remediation."}
+          ]
+        },
+        {
+          "id": "IC-11",
+          "title": "Data protection and handling",
+          "workflowType": "hybrid",
+          "displayOrder": 11,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls. Scan covers R1-R6; upload evidence for R7.",
+          "controlIntents": ["dataLossPreventionConfiguration", "dataRetentionConfiguration", "dataResidencyConfiguration", "dataDeletionConfiguration", "dataIntegrityConfiguration", "dataDeidentificationConfiguration"],
+          "requirements": [
+            {"id": "IC-11-R1", "description": "DLP controls applied to sensitive data stores."},
+            {"id": "IC-11-R2", "description": "Retention settings meet defined requirements."},
+            {"id": "IC-11-R3", "description": "Data residency constraints enforced."},
+            {"id": "IC-11-R4", "description": "Secure deletion/expiry configured."},
+            {"id": "IC-11-R5", "description": "Data integrity is protected through immutability, object lock, or validation."},
+            {"id": "IC-11-R6", "description": "Sensitive data is de-identified through masking or anonymisation where required."},
+            {"id": "IC-11-R7", "description": "A classification-driven data handling policy defines retention, residency, and disposal."}
+          ]
+        },
+        {
+          "id": "IC-12",
+          "title": "AWS control environment (of the cloud)",
+          "workflowType": "document",
+          "displayOrder": 12,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls. AWS of-the-cloud controls, evidenced by AWS assurance reports the entity reviews and relies on.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "IC-12-R1", "description": "Current AWS SOC 2 Type II report obtained from AWS Artifact and on file."},
+            {"id": "IC-12-R2", "description": "Current AWS IRAP assessment on file for in-scope regions, e.g. ap-southeast-2."}
+          ]
+        },
+        {
+          "id": "IC-13",
+          "title": "Technology selection and emerging technology risk",
+          "workflowType": "document",
+          "displayOrder": 13,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls. Judgment-based guidance with no automated scan.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "IC-13-R1", "description": "Security technology solutions are selected and assessed for fitness."},
+            {"id": "IC-13-R2", "description": "Emerging technologies are risk-assessed before adoption."}
+          ]
+        },
+        {
+          "id": "IC-14",
+          "title": "Third-party information security control evaluation",
+          "workflowType": "document",
+          "displayOrder": 14,
+          "description": "Standard (enforceable): CPS 234 para 22. Guidance: CPG 234 - Implementation of controls. Evaluate the design of related-party and third-party controls that protect the entity's information assets; IC-12 is the AWS-specific instance.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "IC-14-R1", "description": "Where information assets are managed by a related party or third party, the entity evaluates the design of that party's information security controls that protect those assets."},
+            {"id": "IC-14-R2", "description": "The evaluation is commensurate with the vulnerabilities and threats with the potential to affect those information assets, in line with the factors in CPS 234 paragraph 21."}
+          ]
+        },
+        {
+          "id": "IC-15",
+          "title": "AI model and agent guardrails and evaluation",
+          "workflowType": "automated-scan",
+          "displayOrder": 15,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls. Guardrails and evaluation that validate models and agents behave acceptably.",
+          "controlIntents": ["modelEvaluationConfiguration"],
+          "requirements": [
+            {"id": "IC-15-R1", "description": "Guardrails and safety constraints are configured for models and agents."},
+            {"id": "IC-15-R2", "description": "Models and agents are evaluated against defined benchmarks, approval gates, and release criteria before and during use."}
+          ]
+        },
+        {
+          "id": "IC-16",
+          "title": "AI data protection: agent memory and training-data lineage",
+          "workflowType": "automated-scan",
+          "displayOrder": 16,
+          "description": "Standard (enforceable): CPS 234 para 21-22. Guidance: CPG 234 - Implementation of controls. Protection of agent memory state and lineage of AI training and retrieval data.",
+          "controlIntents": ["aiMemoryConfiguration", "trainingDataLineageConfiguration"],
+          "requirements": [
+            {"id": "IC-16-R1", "description": "Agent memory state is protected, with configured retention or expiry and encryption of memory."},
+            {"id": "IC-16-R2", "description": "Training, retrieval, and knowledge-base data lineage is tracked for models and agents, including sources, provenance, and dataset approval."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IM",
+      "title": "Incident management",
+      "displayOrder": 6,
+      "controls": [
+        {
+          "id": "IM-01",
+          "title": "Incident detection and response mechanisms",
+          "workflowType": "hybrid",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 234 para 23. Guidance: CPG 234 - Incident management. Robust mechanisms to detect and respond to incidents. Scan covers R1-R4; upload evidence for R5.",
+          "controlIntents": ["threatDetectionFindings", "monitoringAlertingConfiguration", "auditLoggingConfiguration", "incidentResponseConfiguration"],
+          "requirements": [
+            {"id": "IM-01-R1", "description": "Threat detection is enabled across accounts and workloads."},
+            {"id": "IM-01-R2", "description": "Security monitoring and alerting are configured."},
+            {"id": "IM-01-R3", "description": "Audit logging captures account and resource activity."},
+            {"id": "IM-01-R4", "description": "An incident response capability is configured."},
+            {"id": "IM-01-R5", "description": "Robust mechanisms detect and respond to information security incidents in a timely manner, with monitoring strength commensurate with incident impact, responsibilities clearly allocated, and monitoring integrity safeguarded."}
+          ]
+        },
+        {
+          "id": "IM-02",
+          "title": "Information security response plans",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 234 para 24. Guidance: CPG 234 - Incident management. Response plans for plausible incidents.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "IM-02-R1", "description": "Plans are maintained to respond to information security incidents the entity considers could plausibly occur, in line with incidents experienced internally and externally such as malware infection, data breach, and compromise of systems or credentials."}
+          ]
+        },
+        {
+          "id": "IM-03",
+          "title": "Response plan coverage of all incident stages",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 234 para 25(a). Guidance: CPG 234 - Incident management. Plans cover all incident stages.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "IM-03-R1", "description": "Response plans include the mechanisms for managing all relevant stages of an incident, from detection and classification through containment and remediation, evidence preservation, investigation, to post-incident review."}
+          ]
+        },
+        {
+          "id": "IM-04",
+          "title": "Incident escalation and reporting",
+          "workflowType": "document",
+          "displayOrder": 4,
+          "description": "Standard (enforceable): CPS 234 para 25(b). Guidance: CPG 234 - Incident management. Escalation and reporting of incidents.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "IM-04-R1", "description": "Response plans include the mechanisms for escalation and reporting of information security incidents to the Board, other governing bodies and individuals responsible for incident management and oversight, as appropriate."}
+          ]
+        },
+        {
+          "id": "IM-05",
+          "title": "Annual review and testing of response plans",
+          "workflowType": "document",
+          "displayOrder": 5,
+          "description": "Standard (enforceable): CPS 234 para 26. Guidance: CPG 234 - Incident management. Annual review and testing.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "IM-05-R1", "description": "Information security response plans are reviewed and tested annually to ensure they remain effective and fit for purpose."}
+          ]
+        },
+        {
+          "id": "IM-06",
+          "title": "AI adversarial threat detection",
+          "workflowType": "automated-scan",
+          "displayOrder": 6,
+          "description": "Standard (enforceable): CPS 234 para 23. Guidance: CPG 234 - Incident management. Detection of AI-specific adversarial threats.",
+          "controlIntents": ["aiAdversarialThreatFindings"],
+          "requirements": [
+            {"id": "IM-06-R1", "description": "AI-specific adversarial threats, such as prompt injection, jailbreak, model evasion, and unsafe output, are detected across AI workloads."}
+          ]
+        },
+        {
+          "id": "IM-07",
+          "title": "Security activity monitoring",
+          "workflowType": "automated-scan",
+          "displayOrder": 7,
+          "description": "Standard (enforceable): CPS 234 para 23. Guidance: CPG 234 - Incident management. Monitoring of observed security-relevant activity.",
+          "controlIntents": ["privilegedAccessActivity", "authenticationActivity", "authorizationFailureActivity", "configurationChangeActivity", "dataAccessActivity"],
+          "requirements": [
+            {"id": "IM-07-R1", "description": "Privileged access activity is monitored."},
+            {"id": "IM-07-R2", "description": "Authentication events and access-denial events are monitored."},
+            {"id": "IM-07-R3", "description": "Configuration changes to infrastructure and security controls are monitored."},
+            {"id": "IM-07-R4", "description": "Access to sensitive data is monitored."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TEST",
+      "title": "Testing control effectiveness",
+      "displayOrder": 7,
+      "controls": [
+        {
+          "id": "TEST-01",
+          "title": "Systematic control testing program",
+          "workflowType": "hybrid",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 234 para 27. Guidance: CPG 234 - Testing control effectiveness; Attachment G (Testing techniques). Systematic testing program. Scan covers R1; upload evidence for R2-R3.",
+          "controlIntents": ["complianceAssessmentConfiguration"],
+          "requirements": [
+            {"id": "TEST-01-R1", "description": "Automated compliance assessment of control configuration is in place."},
+            {"id": "TEST-01-R2", "description": "A systematic testing program validates the design and operating effectiveness of information security controls, with the nature and frequency of testing commensurate with the rate of change of vulnerabilities and threats, the criticality and sensitivity of the information asset, the consequences of an incident, and the materiality and frequency of change to information assets."},
+            {"id": "TEST-01-R3", "description": "A sufficient set of controls is tested at least annually, and controls protecting information assets exposed to environments where the entity cannot enforce its policies are tested throughout the year."}
+          ]
+        },
+        {
+          "id": "TEST-02",
+          "title": "Assessing reliance on third-party testing",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 234 para 28. Guidance: CPG 234 - Testing control effectiveness. Reliance on third-party testing is assessed.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "TEST-02-R1", "description": "Where information assets are managed by a related party or third party and the entity relies on that party's control testing, the entity assesses whether the nature and frequency of that testing is commensurate with the factors in CPS 234 paragraph 27."}
+          ]
+        },
+        {
+          "id": "TEST-03",
+          "title": "Escalation of testing deficiencies",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 234 para 29. Guidance: CPG 234 - Testing control effectiveness. Deficiencies escalated to the Board or senior management.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "TEST-03-R1", "description": "Testing results that identify information security control deficiencies that cannot be remediated in a timely manner are escalated and reported to the Board or senior management."}
+          ]
+        },
+        {
+          "id": "TEST-04",
+          "title": "Independence and skill of testers",
+          "workflowType": "document",
+          "displayOrder": 4,
+          "description": "Standard (enforceable): CPS 234 para 30. Guidance: CPG 234 - Testing control effectiveness. Testing by skilled, independent specialists.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "TEST-04-R1", "description": "Testing is conducted by appropriately skilled and functionally independent specialists."}
+          ]
+        },
+        {
+          "id": "TEST-05",
+          "title": "Annual review of the testing program",
+          "workflowType": "document",
+          "displayOrder": 5,
+          "description": "Standard (enforceable): CPS 234 para 31. Guidance: CPG 234 - Testing control effectiveness. Annual review of the testing program.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "TEST-05-R1", "description": "The sufficiency of the testing program is reviewed at least annually, or when there is a material change to information assets or the business environment."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IA",
+      "title": "Internal audit",
+      "displayOrder": 8,
+      "controls": [
+        {
+          "id": "IA-01",
+          "title": "Audit logging and retention",
+          "workflowType": "automated-scan",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 234 para 32. Guidance: CPG 234 - Internal audit. Retained, tamper-evident, accurately timestamped audit logs support independent review.",
+          "controlIntents": ["logRetentionConfiguration", "logIntegrityConfiguration", "timeSynchronizationConfiguration"],
+          "requirements": [
+            {"id": "IA-01-R1", "description": "Audit logs are retained in line with policy."},
+            {"id": "IA-01-R2", "description": "Audit log integrity is protected against tampering."},
+            {"id": "IA-01-R3", "description": "Resources use approved time sources so logs are accurately timestamped and correlatable."}
+          ]
+        },
+        {
+          "id": "IA-02",
+          "title": "Internal audit review of information security controls",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 234 para 32. Guidance: CPG 234 - Internal audit. Independent review of control design and operating effectiveness.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "IA-02-R1", "description": "Internal audit activities include a review of the design and operating effectiveness of information security controls, including those maintained by related parties and third parties."}
+          ]
+        },
+        {
+          "id": "IA-03",
+          "title": "Skilled assurance personnel",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 234 para 33. Guidance: CPG 234 - Internal audit. Assurance by appropriately skilled personnel.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "IA-03-R1", "description": "Information security control assurance is provided by personnel appropriately skilled in providing such assurance."}
+          ]
+        },
+        {
+          "id": "IA-04",
+          "title": "Assessment of third-party control assurance",
+          "workflowType": "document",
+          "displayOrder": 4,
+          "description": "Standard (enforceable): CPS 234 para 34. Guidance: CPG 234 - Internal audit. Internal audit assesses the third-party assurance it relies on.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "IA-04-R1", "description": "Where an information security incident affecting the information assets could materially affect the entity or its customers and internal audit intends to rely on a related party's or third party's control assurance, internal audit assesses that assurance, highlighting material deficiencies or the absence of assurance in reporting to the Board."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NOT",
+      "title": "APRA notification",
+      "displayOrder": 9,
+      "controls": [
+        {
+          "id": "NOT-01",
+          "title": "Notification readiness",
+          "workflowType": "hybrid",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 234 para 35-36. Guidance: CPG 234 - Notifications. Technical readiness to notify APRA promptly.",
+          "controlIntents": ["securityContactConfiguration", "monitoringAlertingConfiguration"],
+          "requirements": [
+            {"id": "NOT-01-R1", "description": "Account security contact information is maintained and current."},
+            {"id": "NOT-01-R2", "description": "Alerting is configured to surface material incidents promptly."}
+          ]
+        },
+        {
+          "id": "NOT-02",
+          "title": "Notification of material information security incidents",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 234 para 35. Guidance: CPG 234 - Notifications. 72-hour incident notification to APRA.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "NOT-02-R1", "description": "A documented process notifies APRA as soon as possible and no later than 72 hours after becoming aware of an information security incident that materially affected, or had the potential to materially affect, the entity or the interests of its customers, or that has been notified to other regulators in Australia or other jurisdictions."}
+          ]
+        },
+        {
+          "id": "NOT-03",
+          "title": "Notification of material control weaknesses",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 234 para 36. Guidance: CPG 234 - Notifications. 10-business-day control weakness notification to APRA.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "NOT-03-R1", "description": "A documented process notifies APRA as soon as possible and no later than 10 business days after becoming aware of a material information security control weakness that the entity expects it will not be able to remediate in a timely manner."}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "framework": {
+    "name": "apra-cps-230",
+    "version": "1.0",
+    "title": "APRA CPS 230 Operational Risk Management - AWS Assurance custom framework",
+    "description": "Custom framework mapping APRA CPS 230 Operational Risk Management to AWS Assurance controls. Educational sample only, not legal advice; using it does not make you compliant with CPS 230 and APRA has not reviewed or endorsed it. APRA prudential standards are © Australian Prudential Regulation Authority, used under CC BY 4.0. See the repository README for the full disclaimer."
+  },
+  "controlGroups": [
+    {
+      "id": "RMF",
+      "title": "Risk management framework",
+      "displayOrder": 1,
+      "controls": [
+        {
+          "id": "RMF-01",
+          "title": "Operational risk management obligation",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 230 para 11-12. Guidance: CPG 230 - Key principles. The entity manages its full range of operational risks and maintains standards for conduct and compliance.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RMF-01-R1", "description": "Operational risks arising from inadequate or failed internal processes or systems, the actions or inactions of people, or external drivers and events are identified, assessed and managed across all products, activities, processes and systems."},
+            {"id": "RMF-01-R2", "description": "Appropriate standards for conduct and compliance are set and maintained."}
+          ]
+        },
+        {
+          "id": "RMF-02",
+          "title": "Operational resilience",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 230 para 13. Guidance: CPG 230 - Key principles. Critical operations are protected, adapted, and restored across disruptions.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RMF-02-R1", "description": "To the extent practicable, disruption to critical operations is prevented."},
+            {"id": "RMF-02-R2", "description": "Processes and systems can adapt to continue operating within tolerance levels in the event of a disruption."},
+            {"id": "RMF-02-R3", "description": "Normal operations are resumed promptly once a disruption is over."}
+          ]
+        },
+        {
+          "id": "RMF-03",
+          "title": "Reliance on service providers",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 230 para 14. Guidance: CPG 230 - Key principles. Reliance on a service provider is conditional on continuing to meet prudential obligations.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RMF-03-R1", "description": "The entity relies on a service provider only where it can ensure it can continue to meet its prudential obligations in full."},
+            {"id": "RMF-03-R2", "description": "The risks associated with reliance on service providers are effectively managed."}
+          ]
+        },
+        {
+          "id": "RMF-04",
+          "title": "Operational risk management framework",
+          "workflowType": "document",
+          "displayOrder": 4,
+          "description": "Standard (enforceable): CPS 230 para 15. Guidance: CPG 230 - Risk management framework. The operational risk management framework is a component of the CPS 220 risk management framework.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RMF-04-R1", "description": "Governance arrangements for the oversight of operational risk are maintained."},
+            {"id": "RMF-04-R2", "description": "The operational risk profile is assessed, with a defined risk appetite supported by indicators, limits and tolerance levels."},
+            {"id": "RMF-04-R3", "description": "Internal controls are designed and operating effectively."},
+            {"id": "RMF-04-R4", "description": "Operational risks and incidents are monitored, analysed, reported and escalated appropriately."},
+            {"id": "RMF-04-R5", "description": "Business continuity plans are tested using severe but plausible scenarios."},
+            {"id": "RMF-04-R6", "description": "Processes for the management of service provider arrangements are maintained."}
+          ]
+        },
+        {
+          "id": "RMF-05",
+          "title": "Review of operational risk management",
+          "workflowType": "document",
+          "displayOrder": 5,
+          "description": "Standard (enforceable): CPS 230 para 16. Guidance: CPG 230 - Risk management framework. Operational risk management is reviewed within the CPS 220 / SPS 220 framework reviews.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RMF-05-R1", "description": "Operational risk management is reviewed as part of the risk management framework reviews required under CPS 220 and SPS 220."},
+            {"id": "RMF-05-R2", "description": "The review covers the aspects of operational risk management set out in CPS 230 paragraph 15."}
+          ]
+        },
+        {
+          "id": "RMF-06",
+          "title": "Integration with risk and recovery planning",
+          "workflowType": "document",
+          "displayOrder": 6,
+          "description": "Standard (enforceable): CPS 230 para 17. Guidance: CPG 230 - Risk management framework. Operational risk management integrates with the overall framework and aligns with recovery and exit planning.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RMF-06-R1", "description": "Operational risk management is integrated into the entity's overall risk management framework and processes."},
+            {"id": "RMF-06-R2", "description": "Business continuity planning is consistent with, and does not conflict with or undermine, the entity's recovery and exit planning."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RR",
+      "title": "Roles and responsibilities",
+      "displayOrder": 2,
+      "controls": [
+        {
+          "id": "RR-01",
+          "title": "Board accountability for operational risk oversight",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 230 para 19. Guidance: CPG 230 - Roles and responsibilities. The Board is accountable for oversight of operational risk management.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RR-01-R1", "description": "The Board is accountable for oversight of the entity's operational risk management, including business continuity and the management of service provider arrangements."}
+          ]
+        },
+        {
+          "id": "RR-02",
+          "title": "Clear roles for senior managers",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 230 para 20. Guidance: CPG 230 - Roles and responsibilities. Senior-manager responsibilities for operational risk are clearly set.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RR-02-R1", "description": "The Board ensures the entity sets clear roles and responsibilities for senior managers for operational risk management, including business continuity and the management of service provider arrangements."}
+          ]
+        },
+        {
+          "id": "RR-03",
+          "title": "Board oversight and approvals",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 230 para 21. Guidance: CPG 230 - Roles and responsibilities. The Board oversees the risk profile and approves the BCP, tolerance levels, and the service provider policy.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RR-03-R1", "description": "The Board oversees operational risk management and the effectiveness of key internal controls in maintaining the operational risk profile within risk appetite, receives regular updates on the risk profile, and ensures senior management addresses areas of concern."},
+            {"id": "RR-03-R2", "description": "The Board approves the business continuity plan and tolerance levels for disruptions to critical operations, reviews testing results, and oversees execution of findings."},
+            {"id": "RR-03-R3", "description": "The Board approves the service provider management policy and reviews risk and performance reporting on material service providers."}
+          ]
+        },
+        {
+          "id": "RR-04",
+          "title": "Senior management information to the Board",
+          "workflowType": "document",
+          "displayOrder": 4,
+          "description": "Standard (enforceable): CPS 230 para 22. Guidance: CPG 230 - Roles and responsibilities. Resilience impacts are surfaced to the Board at the point of decision.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "RR-04-R1", "description": "Senior management provides clear and comprehensive information to the Board on the expected impacts on the entity's critical operations when the Board is making decisions that could affect the resilience of critical operations."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ORM",
+      "title": "Operational risk management",
+      "displayOrder": 3,
+      "controls": [
+        {
+          "id": "ORM-01",
+          "title": "Managing the full range of operational risks",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 230 para 23. Guidance: CPG 230 - Operational risk management. Operational risk is managed end-to-end across all business operations, including technology and data risks arising from AI and agentic systems.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "ORM-01-R1", "description": "The entity manages its full range of operational risks, including legal, regulatory, compliance, conduct, technology, data and change management risk."},
+            {"id": "ORM-01-R2", "description": "Senior management is responsible for operational risk management across the end-to-end process for all business operations."}
+          ]
+        },
+        {
+          "id": "ORM-02",
+          "title": "Information and technology capability",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 230 para 24. Guidance: CPG 230 - Operational risk management. IT capability supports critical operations, including AI and agentic systems; information security is governed by CPS 234.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "ORM-02-R1", "description": "Appropriate and sound information and information technology capability is maintained to meet current and projected business requirements and to support critical operations and risk management."},
+            {"id": "ORM-02-R2", "description": "The age and health of information assets is monitored."},
+            {"id": "ORM-02-R3", "description": "The information security requirements of CPS 234 are met (addressed by the CPS 234 framework)."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ORP",
+      "title": "Operational risk profile and assessment",
+      "displayOrder": 4,
+      "controls": [
+        {
+          "id": "ORP-01",
+          "title": "Impact of business and strategic decisions",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 230 para 25. Guidance: CPG 230 - Operational risk profile and assessment. Business and strategic decisions are assessed for their impact on the risk profile and resilience.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "ORP-01-R1", "description": "The impact of business and strategic decisions on the operational risk profile and operational resilience is assessed as part of business and strategic planning processes."},
+            {"id": "ORP-01-R2", "description": "The assessment includes the impact of new products, services, geographies and technologies."}
+          ]
+        },
+        {
+          "id": "ORP-02",
+          "title": "Comprehensive operational risk profile",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 230 para 26. Guidance: CPG 230 - Operational risk profile and assessment. The entity maintains a documented profile of critical operations, dependencies, and scenario analysis, including AI and agentic systems that support critical operations.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "ORP-02-R1", "description": "Information systems monitor operational risk and facilitate reporting to the Board and senior management."},
+            {"id": "ORP-02-R2", "description": "The processes and resources needed to deliver critical operations, their interdependencies, and the associated risks, obligations, key data and controls are identified and documented."},
+            {"id": "ORP-02-R3", "description": "Scenario analysis assesses the potential impact of severe operational risk events and identifies the need for new or amended controls."}
+          ]
+        },
+        {
+          "id": "ORP-03",
+          "title": "Risk assessment before providing a material service",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 230 para 27. Guidance: CPG 230 - Operational risk profile and assessment. A risk assessment precedes providing a material service to another party.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "ORP-03-R1", "description": "A comprehensive risk assessment is conducted before providing a material service to another party, to ensure the entity can continue to meet its prudential obligations after entering into the arrangement."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ORC",
+      "title": "Operational risk controls",
+      "displayOrder": 5,
+      "controls": [
+        {
+          "id": "ORC-01",
+          "title": "Design and embed internal controls",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 230 para 28. Guidance: CPG 230 - Operational risk controls. Controls are designed and embedded to mitigate operational risk within appetite.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "ORC-01-R1", "description": "Internal controls are designed, implemented and embedded to mitigate operational risks in line with risk appetite and to meet compliance obligations."}
+          ]
+        },
+        {
+          "id": "ORC-02",
+          "title": "Monitor, review and test controls",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 230 para 29. Guidance: CPG 230 - Operational risk controls. Controls are tested for effectiveness, results reported, and deficiencies rectified.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "ORC-02-R1", "description": "Controls are regularly monitored, reviewed and tested for design and operating effectiveness, at a frequency commensurate with the materiality of the risks being controlled."},
+            {"id": "ORC-02-R2", "description": "Testing results are reported to senior management."},
+            {"id": "ORC-02-R3", "description": "Gaps or deficiencies in the control environment are rectified in a timely manner."}
+          ]
+        },
+        {
+          "id": "ORC-03",
+          "title": "Remediate material weaknesses",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 230 para 30. Guidance: CPG 230 - Operational risk controls. Material weaknesses are remediated at root cause and remain visible in the risk profile until closed.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "ORC-03-R1", "description": "Material weaknesses in operational risk management, including control gaps, weaknesses and failures, are remediated in a timely manner, with clear accountabilities and assurance and addressing root causes."},
+            {"id": "ORC-03-R2", "description": "Identified control gaps, weaknesses and failures remain recorded in the operational risk profile until they are remediated."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ORI",
+      "title": "Operational risk incidents",
+      "displayOrder": 6,
+      "controls": [
+        {
+          "id": "ORI-01",
+          "title": "Identify, escalate, record and address incidents",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 230 para 31. Guidance: CPG 230 - Operational risk incidents. Incidents and near misses are managed and feed the risk profile.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "ORI-01-R1", "description": "Operational risk incidents and near misses are identified, escalated, recorded and addressed in a timely manner."},
+            {"id": "ORI-01-R2", "description": "Incidents and near misses are taken into account in the assessment of the operational risk profile and control effectiveness in a timely manner."}
+          ]
+        },
+        {
+          "id": "ORI-02",
+          "title": "Notify APRA of material operational risk incidents",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 230 para 32. Guidance: CPG 230 - Operational risk incidents. A material operational risk incident is notified to APRA within 72 hours; an information security incident reported under CPS 234 need not be separately reported here.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "ORI-02-R1", "description": "A documented process notifies APRA as soon as possible and no later than 72 hours after the entity becomes aware of an operational risk incident it determines is likely to have a material financial impact or a material impact on its ability to maintain its critical operations."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BC",
+      "title": "Business continuity and resilience",
+      "displayOrder": 7,
+      "controls": [
+        {
+          "id": "BC-01",
+          "title": "Business continuity obligations",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 230 para 33. Guidance: CPG 230 - Business continuity plan. The umbrella business continuity obligations; detail follows in the controls below.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "BC-01-R1", "description": "Critical operations are defined, identified, and maintained in a register."},
+            {"id": "BC-01-R2", "description": "Reasonable steps are taken to minimise the likelihood and impact of disruptions to critical operations."},
+            {"id": "BC-01-R3", "description": "A credible business continuity plan is maintained, setting out how critical operations are maintained within tolerance levels through disruptions, including disaster recovery planning for critical information assets."},
+            {"id": "BC-01-R4", "description": "The BCP is activated in the event of a disruption, and normal operations are resumed promptly once the disruption is over."}
+          ]
+        },
+        {
+          "id": "BC-02",
+          "title": "Resilient architecture for critical operations",
+          "workflowType": "automated-scan",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 230 para 33. Guidance: CPG 230 - Business continuity plan; Critical operations and tolerance levels. Technical evidence that critical operations are architected to minimise the likelihood and impact of disruptions.",
+          "controlIntents": ["availabilityCapacityConfiguration", "networkTopologyConfiguration", "serviceTrafficRoutingConfiguration", "processingErrorHandlingConfiguration"],
+          "requirements": [
+            {"id": "BC-02-R1", "description": "Critical workloads are deployed for high availability across Availability Zones."},
+            {"id": "BC-02-R2", "description": "Resilient or multi-region topology supports recovery objectives."},
+            {"id": "BC-02-R3", "description": "Traffic routing supports failover."},
+            {"id": "BC-02-R4", "description": "Processing error handling prevents loss on failure."}
+          ]
+        },
+        {
+          "id": "BC-03",
+          "title": "Backup and disaster recovery",
+          "workflowType": "automated-scan",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 230 para 33, 40. Guidance: CPG 230 - Business continuity plan. Technical evidence of disaster recovery capability supporting BCP execution.",
+          "controlIntents": ["backupConfiguration", "restoreTestingConfiguration", "restoreTestingActivity"],
+          "requirements": [
+            {"id": "BC-03-R1", "description": "Backups of critical data are configured."},
+            {"id": "BC-03-R2", "description": "Backup restore is tested."}
+          ]
+        },
+        {
+          "id": "BC-04",
+          "title": "Register and classification of critical operations",
+          "workflowType": "document",
+          "displayOrder": 4,
+          "description": "Standard (enforceable): CPS 230 para 34-36. Guidance: CPG 230 - Critical operations and tolerance levels. Critical operations are classified by material adverse impact.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "BC-04-R1", "description": "Processes whose disruption beyond tolerance levels would have a material adverse impact on depositors, policyholders, beneficiaries or other customers, or on the entity's role in the financial system, are classified as critical operations."},
+            {"id": "BC-04-R2", "description": "At a minimum, the business operations prescribed for the entity's type are classified as critical operations unless the entity can justify otherwise."}
+          ]
+        },
+        {
+          "id": "BC-05",
+          "title": "Tolerance levels for critical operations",
+          "workflowType": "document",
+          "displayOrder": 5,
+          "description": "Standard (enforceable): CPS 230 para 37-38. Guidance: CPG 230 - Critical operations and tolerance levels. Tolerance levels are set for each critical operation.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "BC-05-R1", "description": "For each critical operation, a tolerance level is set for the maximum period of time the entity would tolerate a disruption."},
+            {"id": "BC-05-R2", "description": "For each critical operation, a tolerance level is set for the maximum extent of data loss the entity would accept as a result of a disruption."},
+            {"id": "BC-05-R3", "description": "For each critical operation, a tolerance level is set for the minimum service levels the entity would maintain while operating under alternative arrangements during a disruption."}
+          ]
+        },
+        {
+          "id": "BC-06",
+          "title": "Business continuity plan content",
+          "workflowType": "document",
+          "displayOrder": 6,
+          "description": "Standard (enforceable): CPS 230 para 39. Guidance: CPG 230 - Business continuity plan. The BCP translates the register and tolerance levels into actionable response, resourcing and communications.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "BC-06-R1", "description": "The BCP includes the register of critical operations and associated tolerance levels."},
+            {"id": "BC-06-R2", "description": "The BCP includes triggers to identify a disruption and prompt activation of the plan, with arrangements to direct resources on activation."},
+            {"id": "BC-06-R3", "description": "The BCP sets out the actions the entity would take to maintain critical operations within tolerance levels through disruptions."},
+            {"id": "BC-06-R4", "description": "The BCP includes an assessment of the execution risks, required resources and preparatory measures, including key internal and external dependencies."},
+            {"id": "BC-06-R5", "description": "The BCP includes a communications strategy to support execution of the plan."}
+          ]
+        },
+        {
+          "id": "BC-07",
+          "title": "BCP execution capability and tolerance monitoring",
+          "workflowType": "document",
+          "displayOrder": 7,
+          "description": "Standard (enforceable): CPS 230 para 40. Guidance: CPG 230 - Business continuity plan. The entity can execute the BCP and monitors compliance with tolerance levels.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "BC-07-R1", "description": "The capabilities required to execute the BCP are maintained, including access to people, resources and technology."},
+            {"id": "BC-07-R2", "description": "Compliance with tolerance levels is monitored."},
+            {"id": "BC-07-R3", "description": "Any failure to meet tolerance levels is reported to the Board, together with a remediation plan."}
+          ]
+        },
+        {
+          "id": "BC-08",
+          "title": "Notification of disruption outside tolerance",
+          "workflowType": "document",
+          "displayOrder": 8,
+          "description": "Standard (enforceable): CPS 230 para 41. Guidance: CPG 230 - Business continuity plan. APRA is notified of a critical-operation disruption outside tolerance within 24 hours.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "BC-08-R1", "description": "A documented process notifies APRA as soon as possible and no later than 24 hours after the entity suffers a disruption to a critical operation outside tolerance, covering the nature of the disruption, the action taken, the likely impact on business operations, and the timeframe for returning to normal operations."}
+          ]
+        },
+        {
+          "id": "BC-09",
+          "title": "Resilience and continuity testing",
+          "workflowType": "hybrid",
+          "displayOrder": 9,
+          "description": "Standard (enforceable): CPS 230 para 42-43. Guidance: CPG 230 - Testing and review. Scan covers R1; upload evidence for R2-R3.",
+          "controlIntents": ["faultInjectionTestingConfiguration"],
+          "requirements": [
+            {"id": "BC-09-R1", "description": "Fault injection or resilience testing validates recovery within tolerance."},
+            {"id": "BC-09-R2", "description": "A systematic BCP testing program covers all critical operations and includes an annual business continuity exercise."},
+            {"id": "BC-09-R3", "description": "Testing exercises the effectiveness of the BCP and the entity's ability to meet tolerance levels across a range of severe but plausible scenarios, and is tailored to the entity's material risks, including disruptions to services provided by material service providers."}
+          ]
+        },
+        {
+          "id": "BC-10",
+          "title": "Annual BCP update",
+          "workflowType": "document",
+          "displayOrder": 10,
+          "description": "Standard (enforceable): CPS 230 para 44. Guidance: CPG 230 - Testing and review. The BCP is kept current at least annually.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "BC-10-R1", "description": "The BCP is updated as necessary on an annual basis to reflect changes in legal or organisational structure, business mix, strategy or risk profile, and to address shortcomings identified through review and testing of the BCP."}
+          ]
+        },
+        {
+          "id": "BC-11",
+          "title": "Internal audit review of the BCP",
+          "workflowType": "document",
+          "displayOrder": 11,
+          "description": "Standard (enforceable): CPS 230 para 45. Guidance: CPG 230 - Testing and review. Internal audit assures the Board on the BCP and its testing.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "BC-11-R1", "description": "Internal audit periodically reviews the BCP and provides assurance to the Board that it is a credible plan for maintaining critical operations within tolerance levels through severe disruptions."},
+            {"id": "BC-11-R2", "description": "Internal audit provides assurance to the Board that BCP testing procedures are adequate and have been conducted satisfactorily."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SP",
+      "title": "Service provider management",
+      "displayOrder": 8,
+      "controls": [
+        {
+          "id": "SP-01",
+          "title": "Service provider management policy",
+          "workflowType": "document",
+          "displayOrder": 1,
+          "description": "Standard (enforceable): CPS 230 para 46-47. Guidance: CPG 230 - Management of service provider arrangements. A comprehensive policy governs identification and management of service provider arrangements.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "SP-01-R1", "description": "A comprehensive service provider management policy is maintained, covering how the entity identifies material service providers and manages service provider arrangements, including material risks."},
+            {"id": "SP-01-R2", "description": "The policy sets out the approach to entering into, monitoring, substituting and exiting agreements with material service providers, and to managing the risks associated with them."},
+            {"id": "SP-01-R3", "description": "The policy sets out the approach to managing the risks associated with any fourth parties that material service providers rely on to deliver a critical operation."}
+          ]
+        },
+        {
+          "id": "SP-02",
+          "title": "Register of material service providers",
+          "workflowType": "document",
+          "displayOrder": 2,
+          "description": "Standard (enforceable): CPS 230 para 48-51. Guidance: CPG 230 - Material service providers. A register of material service providers is maintained and submitted to APRA, including AI, foundation-model, and agent-platform providers where material.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "SP-02-R1", "description": "A register of material service providers is identified and maintained, and the material risks of using them are managed."},
+            {"id": "SP-02-R2", "description": "Providers of the services prescribed for the entity's type are classified as material unless the entity can justify otherwise."},
+            {"id": "SP-02-R3", "description": "The register of material service providers is submitted to APRA on an annual basis."}
+          ]
+        },
+        {
+          "id": "SP-03",
+          "title": "Due diligence before material arrangements",
+          "workflowType": "document",
+          "displayOrder": 3,
+          "description": "Standard (enforceable): CPS 230 para 52. Guidance: CPG 230 - Service provider agreements. Due diligence precedes entering into or materially modifying a material arrangement.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "SP-03-R1", "description": "Before entering into or materially modifying a material arrangement, the entity undertakes appropriate due diligence, including an appropriate selection process and an assessment of the service provider's ability to provide the service on an ongoing basis."},
+            {"id": "SP-03-R2", "description": "The entity assesses the financial and non-financial risks from reliance on the service provider, including risks associated with geographic location or concentration of the service provider or the parties it relies on."}
+          ]
+        },
+        {
+          "id": "SP-04",
+          "title": "Formal agreements for material arrangements",
+          "workflowType": "document",
+          "displayOrder": 4,
+          "description": "Standard (enforceable): CPS 230 para 53-54. Guidance: CPG 230 - Service provider agreements. Material arrangements are governed by a formal legally binding agreement, including APRA access rights.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "SP-04-R1", "description": "Each material arrangement is governed by a formal legally binding agreement specifying the services and service levels, and the rights, responsibilities and expectations of each party, including ownership and control of data, dispute resolution, audit access, liability and indemnity."},
+            {"id": "SP-04-R2", "description": "The agreement includes provisions to ensure the entity can meet its legal and compliance obligations, requires notification of the provider's use of other material service providers it relies on, makes the provider liable for sub-contractor failure, and includes force majeure and termination provisions."},
+            {"id": "SP-04-R3", "description": "The agreement allows APRA to access related documentation and data, conduct on-site visits to the service provider, and ensures the provider does not impede APRA in fulfilling its duties."}
+          ]
+        },
+        {
+          "id": "SP-05",
+          "title": "Ongoing risk management of material arrangements",
+          "workflowType": "document",
+          "displayOrder": 5,
+          "description": "Standard (enforceable): CPS 230 para 55-56. Guidance: CPG 230 - Monitoring, notifications and review. Risks of each material arrangement are identified and managed on an ongoing basis.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "SP-05-R1", "description": "For each material arrangement, the entity identifies and manages risks that could affect the service provider's ability to provide the service on an ongoing basis."},
+            {"id": "SP-05-R2", "description": "The entity identifies and manages risks to itself resulting from the arrangement, such as step-in or contagion risk."},
+            {"id": "SP-05-R3", "description": "The entity maintains its ability to execute its BCP if needed, and to conduct an orderly exit from the arrangement if needed."}
+          ]
+        },
+        {
+          "id": "SP-06",
+          "title": "Monitoring of material arrangements",
+          "workflowType": "document",
+          "displayOrder": 6,
+          "description": "Standard (enforceable): CPS 230 para 59. Guidance: CPG 230 - Monitoring, notifications and review. Material arrangements are monitored, with reporting to senior management.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "SP-06-R1", "description": "Material arrangements are monitored, with senior management receiving reporting commensurate with the nature and usage of the service."},
+            {"id": "SP-06-R2", "description": "Monitoring includes a regular assessment of performance against agreed service levels, the effectiveness of controls to manage service provider risks, and the compliance of both parties with the agreement."}
+          ]
+        },
+        {
+          "id": "SP-07",
+          "title": "Notifications on material arrangements",
+          "workflowType": "document",
+          "displayOrder": 7,
+          "description": "Standard (enforceable): CPS 230 para 60. Guidance: CPG 230 - Monitoring, notifications and review. APRA is notified of critical-operation agreements and material offshoring arrangements.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "SP-07-R1", "description": "A documented process notifies APRA as soon as possible and no later than 20 business days after entering into or materially changing an agreement for a service on which the entity relies to undertake a critical operation."},
+            {"id": "SP-07-R2", "description": "APRA is notified prior to entering into any material offshoring arrangement, or when a significant change is proposed to such an arrangement, including where data or personnel relevant to the service will be located offshore."}
+          ]
+        },
+        {
+          "id": "SP-08",
+          "title": "Internal audit review of outsourced critical operations",
+          "workflowType": "document",
+          "displayOrder": 8,
+          "description": "Standard (enforceable): CPS 230 para 61. Guidance: CPG 230 - Monitoring, notifications and review. Internal audit reviews outsourced critical operations and reports on policy compliance.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "SP-08-R1", "description": "Internal audit reviews any proposed material arrangement involving the outsourcing of a critical operation."},
+            {"id": "SP-08-R2", "description": "Internal audit regularly reports to the Board or Board Audit Committee on the compliance of such arrangements with the entity's service provider management policy."}
+          ]
+        },
+        {
+          "id": "SP-09",
+          "title": "AWS as a material service provider",
+          "workflowType": "document",
+          "displayOrder": 9,
+          "description": "Standard (enforceable): CPS 230 para 14, 55. Guidance: CPG 230 - Material service providers. AWS reliance is supported by AWS control assurance; the CPS 230 counterpart to CPS 234 IC-12.",
+          "controlIntents": [],
+          "requirements": [
+            {"id": "SP-09-R1", "description": "AWS is recorded in the material service provider register with its services classified."},
+            {"id": "SP-09-R2", "description": "AWS control assurance (SOC, IRAP via AWS Artifact) is obtained and reviewed to support reliance."}
+          ]
+        }
+      ]
+    }
+  ]
+}
